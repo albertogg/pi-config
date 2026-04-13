@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Project-local Pi state
+.pi/
+
+# Env files
+.env
+.env.*
+
+# Editor
+.vscode/
+.idea/

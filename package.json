@@ -1,0 +1,31 @@
+{
+  "name": "@albertogg/pi-config",
+  "version": "0.1.0",
+  "description": "Albert's Pi extensions and skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/albertogg/pi-config.git"
+  },
+  "license": "MIT",
+  "readme": "README.md",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-skill"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-tui": "*"
+  },
+  "dependencies": {}
+}
