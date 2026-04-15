@@ -9,7 +9,7 @@ This repo follows the same single-package shape as [`agent-stuff`](https://githu
 - Publishable to npm
 - Installable from a local path
 - Friendly for local iteration with `/reload`
-- Easy to compose with third-party and local packages via `settings.json`
+- Easy to add to your existing Pi `settings.json`
 
 ## Install
 
@@ -41,30 +41,11 @@ pi -e /absolute/path/to/pi-config
 pi install npm:@albertogg/pi-config
 ```
 
-## Project settings
-
-This repo includes a committed project-local settings file at `.pi/settings.json` based on your current Pi setup.
-
-```json
-{
-  "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-5.4",
-  "packages": [
-    "npm:@albertogg/pi-config",
-    "npm:@juanibiapina/pi-tokyonight",
-    "npm:@sherif-fanous/pi-rtk"
-  ],
-  "theme": "tokyonight-moon",
-  "hideThinkingBlock": true,
-  "defaultThinkingLevel": "medium"
-}
-```
-
-Use this as the base package composition, then add more packages as needed.
-
 ## Compose with third-party or local packages
 
-Use `settings.json` to combine this package with others.
+This repo no longer ships a project-local `.pi/settings.json`.
+
+Instead, add this package to your own Pi `settings.json` and compose it with any other packages you use.
 
 Example:
 
@@ -81,8 +62,8 @@ Example:
 Recommended workflow:
 
 - Keep personal default extensions and skills in this repo
-- Add third-party Pi packages in `settings.json`
-- Add in-progress local Pi packages by absolute path in `settings.json`
+- Add third-party Pi packages in your Pi `settings.json`
+- Add in-progress local Pi packages by absolute path in your Pi `settings.json`
 - Edit local packages in place, then run `/reload`
 
 ## Repo layout
@@ -90,14 +71,10 @@ Recommended workflow:
 ```text
 extensions/
 skills/
-.pi/settings.json
 ```
 
 - `extensions/` — personal Pi extensions
 - `skills/` — personal Pi skills
-- `.pi/settings.json` — project-local package composition
-
-## Included skills
 
 ## Included extensions
 

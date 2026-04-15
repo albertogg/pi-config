@@ -8,11 +8,10 @@ All notable changes to this package will be documented in this file.
 
 - Reset repo to a fresh `agent-stuff`-style personal Pi package baseline
 - Removed sample extensions and sample skills
-- Added committed project-local `.pi/settings.json` starter config
 - Rewrote README around local installs, npm installs, `/reload`, and package composition
+- Removed the repo-local `.pi/settings.json` and updated docs to point at the user's Pi `settings.json`
 - Bundled personal skills from `~/.agents/skills` and `~/.dotfiles/config/.config/opencode/skills`
 - Added personal `attention-notify` extension from `~/.pi/agent/extensions`
-- Synced project `.pi/settings.json` from `~/.pi/agent/settings.json`
 
 ## [0.1.0] - 2026-04-12
 
