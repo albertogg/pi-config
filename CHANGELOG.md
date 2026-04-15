@@ -12,6 +12,7 @@ All notable changes to this package will be documented in this file.
 - Rewrote README around local installs, npm installs, `/reload`, and package composition
 - Bundled personal skills from `~/.agents/skills` and `~/.dotfiles/config/.config/opencode/skills`
 - Added personal `attention-notify` extension from `~/.pi/agent/extensions`
+- Synced project `.pi/settings.json` from `~/.pi/agent/settings.json`
 
 ## [0.1.0] - 2026-04-12
 
